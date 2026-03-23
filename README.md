@@ -137,14 +137,14 @@ npm run dev
 
 ### 6. 访问应用
 
-- 前端：http://localhost:5173
-- 后端 API: http://localhost:3000
+- 前端：<http://localhost:5173>
+- 后端 API: <http://localhost:3000>
 
 ## 📖 使用指南
 
 ### 注册账号
 
-1. 访问 http://localhost:5173
+1. 访问 <http://localhost:5173>
 2. 切换到"注册"标签
 3. 输入用户名、邮箱、密码
 4. 点击"注册"
