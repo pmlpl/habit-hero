@@ -16,7 +16,7 @@ export default defineConfig({
             '/api': {
                 target: 'http://localhost:3000',
                 changeOrigin: true,
-                rewrite: (path) => path.replace(/^\/api/, ''),
+                // 不移除 /api 前缀，直接转发到后端
             },
         },
     },

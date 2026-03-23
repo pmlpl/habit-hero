@@ -14,6 +14,7 @@ async function bootstrap() {
         forbidNonWhitelisted: true,
         transform: true,
     }));
+    app.setGlobalPrefix('api');
     const port = process.env.PORT || 3000;
     await app.listen(port);
     console.log(`🚀 服务器运行在 http://localhost:${port}`);
